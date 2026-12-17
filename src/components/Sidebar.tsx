@@ -1,7 +1,7 @@
 import styled from 'styled-components';
 import { useTheme } from '../contexts/ThemeContext';
 import { useLanguage } from '../contexts/LanguageContext';
-import profileImg from '../assets/img1.jpg';
+import profileImg from '../assets/profile-cat.jpg';
 import { useState } from 'react';
 
 const SidebarContainer = styled.aside<{ $isDark: boolean }>`
