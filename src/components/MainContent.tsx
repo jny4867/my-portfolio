@@ -282,6 +282,9 @@ const PdfButton = styled.a<{ $isDark: boolean }>`
   }
 `;
 
+// 전체 포트폴리오 PDF 링크. 비워두면 버튼이 표시되지 않습니다.
+const PORTFOLIO_URL = '';
+
 interface MainContentProps {
   onMouseMove?: (e: React.MouseEvent<HTMLElement>) => void;
 }
@@ -425,17 +428,19 @@ const MainContent = forwardRef<HTMLElement, MainContentProps>(
               )}
             </ProjectItem>
           ))}
-          <PdfButton
-            $isDark={isDarkMode}
-            href="#"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24">
-              <path d="M14,2H6A2,2 0 0,0 4,4V20A2,2 0 0,0 6,22H18A2,2 0 0,0 20,20V8L14,2M18,20H6V4H13V9H18V20Z" />
-            </svg>
-            {t.sections.projects.viewAllPortfolio}
-          </PdfButton>
+          {PORTFOLIO_URL && (
+            <PdfButton
+              $isDark={isDarkMode}
+              href={PORTFOLIO_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M14,2H6A2,2 0 0,0 4,4V20A2,2 0 0,0 6,22H18A2,2 0 0,0 20,20V8L14,2M18,20H6V4H13V9H18V20Z" />
+              </svg>
+              {t.sections.projects.viewAllPortfolio}
+            </PdfButton>
+          )}
         </Section>
       </MainContainer>
     );

@@ -35,7 +35,7 @@ export const translations = {
             title: '프로그래머스 데브코스',
             period: '2024 - 2025',
             description:
-              ['JavaScript, TypeScript, React를 위주로 아이디어 구상부터 기획, 문서화, UI/UX 디자인, 각 기능 개발, 배포까지 이르는 전 사이클을 경험하였습니다.',],
+              'JavaScript, TypeScript, React를 위주로 아이디어 구상부터 기획, 문서화, UI/UX 디자인, 각 기능 개발, 배포까지 이르는 전 사이클을 경험하였습니다.',
             website: 'https://programmers.co.kr/',
             github: '',
           },
@@ -64,11 +64,11 @@ export const translations = {
           {
             title: 'Wayferer',
             year: '2025',
-            description: 'Websoket 기반 다인용 실시간 여행 플래너',
+            description: 'WebSocket 기반 다인용 실시간 여행 플래너',
             specialFeature: 'GoogleMap API, 실시간 채팅, 협업 및 상태 공유',
             tech: ['React', 'TypeScript', 'Styled-Component','Storybook'],
             website: '',
-            github: '',
+            github: 'https://github.com/prgrms-web-devcourse-final-project/WEB1_2_TravelMaker_FE',
           },
           {
             title: 'MUX',
@@ -77,7 +77,7 @@ export const translations = {
             specialFeature: 'Youtube API, 멀티미디어 파일 처리, 알림 및 커뮤니티 기능',
             tech: ['React', 'JavaScript', 'Styled-Component'],
             website: '',
-            github: '',
+            github: 'https://github.com/prgrms-fe-devcourse/NFE1_2_2_MUX',
           },
           {
             title: 'Echo- Tracker',
@@ -86,7 +86,7 @@ export const translations = {
             specialFeature: '맞춤형 헤더 위변조를 통한 익명성 확보 및 자동화된 위협 모니터링',
             tech: ['Python', 'Dark Web Intelligence'],
             website: '',
-            github: '',
+            github: 'https://github.com/WHS-Killer-Whale/Echo-Tracker',
           },
           {
             title: '영상 처리 기반 실시간 수면 패턴 분석 및 환경 제어 시스템 ',
@@ -94,7 +94,7 @@ export const translations = {
             description: 'OpenCV와 Embedded System을 활용한 IoT 솔루션과 해당 설비를 제어하는 HMI 앱',
             specialFeature: '실시간 영상 처리 및 IoT 설비 연동, 사용자 수면 패턴 분석',
             tech: ['OpenCV', 'Python', 'Java', 'AndroidStudio', 'WebSocket'],
-            website: '',
+            website: 'https://drive.google.com/file/d/1ucvWWdt67M124NvzWxumKDIUTo86NbVu/view?usp=sharing',
             github: '',
           },
         ],
@@ -138,7 +138,7 @@ export const translations = {
             period: '2024 - 2025',
             description:
               'Web application development using React and TypeScript. UI/UX design and implementation to improve user experience. Contributed to performance optimization and accessibility enhancement.',
-            website: '',
+            website: 'https://programmers.co.kr/',
             github: '',
           },
           {
@@ -146,7 +146,7 @@ export const translations = {
             period: '2023 - 2024',
             description:
               'After completing the information security curriculum, I developed a CLI automation program using Python in the dark web intelligence field.',
-            website: '',
+            website: 'https://www.kitribob.kr/',
             github: '',
           },
           {
@@ -154,7 +154,7 @@ export const translations = {
             period: '2019 - 2024',
             description:
               'I majored in Information and Communication Engineering and learned the entire mechanism from data generation to system processing. As a graduation project, I completed a project that captures and analyzes users\' sleep patterns using OpenCV, Raspberry Pi, and various modules, visualizing them as graphs, and developed an HMI app to control facilities.',
-            website: '',
+            website: 'https://www.yu.ac.kr/ice/index.do',
             github: '',
           },
         ],
@@ -168,9 +168,9 @@ export const translations = {
             year: '2025',
             description: 'WebSocket-based multi-user travel planner web application',
             specialFeature: 'GoogleMap API integration, real-time chat and collaborative scheduling',
-            tech: ['React', 'TypeScript', 'Styled-Component'],
+            tech: ['React', 'TypeScript', 'Styled-Component', 'Storybook'],
             website: '',
-            github: '',
+            github: 'https://github.com/prgrms-web-devcourse-final-project/WEB1_2_TravelMaker_FE',
           },
           {
             title: 'MUX',
@@ -179,7 +179,7 @@ export const translations = {
             specialFeature: 'YouTube API integration, multimedia file handling, notifications and community features',
             tech: ['React', 'JavaScript', 'Styled-Component'],
             website: '',
-            github: '',
+            github: 'https://github.com/prgrms-fe-devcourse/NFE1_2_2_MUX',
           },
           {
             title: 'Echo-Tracker',
@@ -188,7 +188,7 @@ export const translations = {
             specialFeature: 'Custom header spoofing for anonymity, automated threat monitoring and data collection',
             tech: ['Python', 'Dark Web Intelligence'],
             website: '',
-            github: '',
+            github: 'https://github.com/WHS-Killer-Whale/Echo-Tracker',
           },
           {
             title: 'Real-time Sleep Pattern Analysis and Environment Control System based on Image Processing',
