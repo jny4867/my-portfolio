@@ -6,10 +6,10 @@ export const translations = {
               last: '나영'
              },
       bio: {
-        title: '안녕하세요. 신입 개발자 전나영입니다.',
+        title: '안녕하세요. 개발을 이해하는 서비스 기획자 전나영입니다.',
         description: [
-          'React, TypeScript, Node.js 기반의 스택을 주로 다루고 있습니다.',
-          '제 역량을 발휘해서 함께 제품을 개발하며 성장시킬 곳을 찾고 있습니다.',
+          'SI 회사에서 공공기관 시스템 고도화 프로젝트의 기획과 PL을 맡고 있습니다.',
+          '요구사항을 화면과 기능 명세로 구체화하고, 개발팀이 바로 구현할 수 있는 문서를 만듭니다.',
         ]
       },
       nav: {
@@ -22,15 +22,23 @@ export const translations = {
       about: {
         title: '핵심 역량',
         content: [
-          '팀원과 유연하게 소통하며 개발합니다.',
-          '자원의 소모를 줄이는 방법을 고민하며,',
-          '유지보수성과 확장성을 고려한 코드를 작성합니다.',
+          '요구사항을 유스케이스와 화면 설계서로 구체화합니다.',
+          'WBS로 일정을 관리하고, 테스트와 결함 조치까지 품질을 끝까지 챙깁니다.',
+          '개발 경험을 바탕으로 기술 제약을 이해하고, 개발자와 같은 언어로 소통합니다.',
         ],
       },
       experience: {
         title: '경험',
         viewAllResume: '전체 이력서 보기',
         items: [
+          {
+            title: 'SI 기업 · 매니저 (기획 / PL)',
+            period: '2026 - 현재',
+            description:
+              '공공기관 시스템 고도화 프로젝트에서 기획자이자 PL로서 요구사항 분석부터 설계, 테스트까지 프로젝트 전반을 이끌고 있습니다.',
+            website: '',
+            github: '',
+          },
           {
             title: '프로그래머스 데브코스',
             period: '2024 - 2025',
@@ -61,6 +69,15 @@ export const translations = {
         title: '프로젝트',
         viewAllPortfolio: '전체 포트폴리오 보기',
         items: [
+          {
+            title: '공공기관 시스템 고도화',
+            year: '2026',
+            description: '공공기관 업무 시스템 고도화 프로젝트 기획 및 PL',
+            specialFeature: 'WBS 일정 관리, 유스케이스 정의, 화면 설계서 작성, 테스트 결과서 작성 및 결함 조치 관리',
+            tech: ['유스케이스', '화면 설계서', 'WBS', '테스트 결과서'],
+            website: '',
+            github: '',
+          },
           {
             title: 'Wayferer',
             year: '2025',
@@ -108,11 +125,10 @@ export const translations = {
               last: 'Nayoung'
              },
       bio: {
-        title: "Hi, I'm a Junior Developer, Nayoung Jeon.",
+        title: "Hi, I'm Nayoung Jeon, a Service Planner who understands development.",
         description: [
-          "My core technical stack is based on React, TypeScript, and Node.js.",
-          "I am seeking a role where I can leverage my skills to contribute to product development and drive the service's growth.",
-          "I want to build great products and grow alongside the company."
+          "I work as a Planner and Project Lead at an SI company on a public-sector system enhancement project.",
+          "I turn requirements into screen and functional specifications that developers can build from right away."
         ]
       },
       nav: {
@@ -125,14 +141,23 @@ export const translations = {
       about: {
         title: 'Key Competencies',
         content: [
-          'Maintain flexible and open communication with the team.',
-          'Focus on optimizing performance and minimizing resource consumption.','Design scalable architecture and write clean, maintainable code.',
+          'Turn requirements into use cases and screen design specifications.',
+          'Manage schedules with WBS and own quality through testing and defect resolution.',
+          'Understand technical constraints from hands-on development and speak the same language as developers.',
         ],
       },
       experience: {
         title: 'EXPERIENCE',
         viewAllResume: 'View Full Resume',
         items: [
+          {
+            title: 'Manager (Planning / PL), SI Company',
+            period: '2026 - Present',
+            description:
+              'Leading planning and project management for a public-sector system enhancement project, from requirements analysis through design and testing.',
+            website: '',
+            github: '',
+          },
           {
             title: 'Programmers DevCourse',
             period: '2024 - 2025',
@@ -163,6 +188,15 @@ export const translations = {
         title: 'PROJECTS',
         viewAllPortfolio: 'View Full Portfolio',
         items: [
+          {
+            title: 'Public-Sector System Enhancement',
+            year: '2026',
+            description: 'Planning and project lead for a public-sector business system enhancement project',
+            specialFeature: 'WBS scheduling, use case definition, screen design specifications, test result reports and defect management',
+            tech: ['Use Cases', 'Screen Design Spec', 'WBS', 'Test Reports'],
+            website: '',
+            github: '',
+          },
           {
             title: 'Wayferer',
             year: '2025',
